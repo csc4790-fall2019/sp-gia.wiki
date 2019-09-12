@@ -1,4 +1,4 @@
-# (Insert Awesome Name Here)
+# DormMate
  
 ## Who? 
 Team GIA (Gabby, Ike, and Anthony)
