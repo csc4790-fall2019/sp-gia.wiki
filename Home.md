@@ -1,4 +1,4 @@
-# Insert Name Here
+# (Insert Awesome Name Here)
  
 ## Who? 
 Team GIA (Gabby, Ike, and Anthony)
