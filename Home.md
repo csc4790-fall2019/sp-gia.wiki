@@ -13,5 +13,5 @@ The college roommate selection process is the first independent choice that ever
 Our app will be a web-based platform.
 
 ## How?
-The back-end will be built in Go, the front-end built out using Angular, and the database we'll be using is MySQL.
+The back-end will be built in Go, the front-end built out using AngularJS, and the database we'll be using is MySQL.
 We're also going to be using Facebook API for logging in users with existing Facebook accounts. For users who do not have a facebook account, we aim to have an email associated account sign up using their Villanova email which will be handled by our backend and database.
