@@ -1,1 +1,3 @@
-Gabby: This week I spent most of the week learning AngularJS and refreshing my JavaScript skills. We worked together as a group to plan out what we wanted each page to look like and have a general idea of what information we want to be available on each profile. 
+Gabby: This week I spent most of the week learning Angular and refreshing my JavaScript skills. We worked together as a group to plan out what we wanted each page to look like and have a general idea of what information we want to be available on each profile. 
+
+Ike: This week I refreshed my memory of Angular and basic front end tools. I also created a Facebook developer's profile, which allowed me to create an API key to use when we create the login page. I also began the creation of the login page. By next week I plan to make significant progress on 1 or more pages and link them together.
