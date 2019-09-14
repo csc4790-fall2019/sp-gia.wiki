@@ -1,0 +1,1 @@
+Gabby: This week I spent most of the week learning AngularJS and refreshing my JavaScript skills. We worked together as a group to plan out what we wanted each page to look like and have a general idea of what information we want to be available on each profile. 
