@@ -1,1 +1,3 @@
 Gabby - This week I was attending the Grace Hopper Conference so I was unable to work on anything that I planned to do this week. This upcoming week I plan to address what I was planning to work on this past week; setting up the page users will use to see and edit their profile.
+
+Ike- This wee I started the look of the matching pages. I got a little into the design, but then my laptop crashed and would not start up again. We left for our game against William and Mary on Friday morning, so I am not able to get a laptop or work on the project for the whole weekend. This is my only blocker. Next week I plan on going home to get my older laptop and finish the matching pages and connecting the back end to the front end.
