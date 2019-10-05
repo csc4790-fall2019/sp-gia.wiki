@@ -1,0 +1,1 @@
+Gabby - This week I was attending the Grace Hopper Conference so I was unable to work on anything that I planned to do this week. This upcoming week I plan to address what I was planning to work on this past week; setting up the page users will use to see and edit their profile.
