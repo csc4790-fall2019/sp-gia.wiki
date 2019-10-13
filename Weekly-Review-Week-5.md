@@ -1,1 +1,3 @@
 Anthony - Yes, I'm pretty bad at doing these, my bad. This week I worked on solving the backend issues concerning Mongo in the db.go file. I also finally pushed to the git repo and fixed my local structure after having coded without pushing. This following week, I plan on connecting the frontend and backend. I need to test the creation of users. Method to do POST and GET requests is done but more extensive testing is needed.
+
+Gabby - This week I worked on setting up the match component, the page that users will view to find people they would potentially like to room with. This up coming week I plan to continue working on this page so that it will display the preferences that each user enters.
