@@ -1,1 +1,3 @@
 Gabby- This week I worked on the Match page, and the routing for it. I also worked on getting a survey so that we could have "users" so that we can test out the function ability of finding a roommate without having to come up with a bunch of different users. This upcoming week I plan to continue work on the Match page and the functionality of it.
+
+Anthony - Got the api migrated to Mongo. Made a new user endpoint to post new users. Next week I plan on working on the backend of the matching and possibly the chat room. 
