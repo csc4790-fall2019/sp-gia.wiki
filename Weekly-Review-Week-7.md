@@ -1,0 +1,1 @@
+Anthony - This week I didn't have time to do much, refined the createProfile endpoint in the API. I was busy with a group project in Programming Languages and preparation leading into Special Olympics.
