@@ -1,0 +1,1 @@
+Anthony - I adjusted the struct to the database for each user. Layed the infrastructure to handle the matching of users.
