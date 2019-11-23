@@ -1,0 +1,1 @@
+Anthony - This week I spent time refining the functionality of endpoints to more accurately represent the user stories we're trying to create. Specifically, getting a new user for the matching page once the decision has been made to like/maybe.
