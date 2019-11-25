@@ -1,1 +1,2 @@
 Anthony - This week I spent time refining the functionality of endpoints to more accurately represent the user stories we're trying to create. Specifically, getting a new user for the matching page once the decision has been made to like/maybe.
+Gabby - this week I worked on the Match page, specifically the Get/Post requests that need to be made so that a user's profile shows up when another user is looking through different profiles
